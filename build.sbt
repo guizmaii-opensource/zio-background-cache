@@ -21,7 +21,7 @@ addCommandAlias("check", "scalafixAll --check; scalafmtCheckAll; scalafmtSbtChec
 // ### Dependencies ###
 
 lazy val zioVersion              = "2.1.27"
-lazy val zioOpenTelemetryVersion = "4.0.0-RC14"
+lazy val zioOpenTelemetryVersion = "4.0.0-RC15"
 
 // ### Modules ###
 
